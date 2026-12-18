@@ -8,7 +8,7 @@
       "hue": 45,
       "steam_appid": 1580180,
       "badge": "Новинка",
-      "translationProgress": 50,
+      "translationProgress": 90,
       "compare": {
       "before": "https://raw.githubusercontent.com/gustihax/lichtar-catalog/main/shots/gunbrella-original.jpg",
       "after": "https://raw.githubusercontent.com/gustihax/lichtar-catalog/main/shots/gunbrella-ua.jpg"
@@ -20,6 +20,13 @@
         "Gunbrella"
       ],
       "log": [
+        {
+          "v": "0.9",
+          "d": "18 грудня 2026",
+          "i": [
+            ["imp", "Перекладено 90% тексту гри"]
+          ]
+        },
         {
           "v": "0.1",
           "d": "25 жовтня 2026",
